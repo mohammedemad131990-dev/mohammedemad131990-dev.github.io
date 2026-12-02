@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://mohammedemad131990-dev.github.io/sitemap.xml
